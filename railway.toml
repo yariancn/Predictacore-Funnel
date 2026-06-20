@@ -1,0 +1,7 @@
+[build]
+builder = "nixpacks"
+
+[deploy]
+healthcheckPath = "/funnel/api/health"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
